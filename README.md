@@ -1,4 +1,4 @@
-# Docker Learning – Day 1
+INTERNSHIP 
 
 **Date:** December 9, 2026
 
