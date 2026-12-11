@@ -1,0 +1,38 @@
+Day 3 – SQL Server Data Types
+SQL Server data types define what type of values can be stored in a column.
+1. Main Data Types
+Category	Data Type	Example
+Integer	INT	100
+	BIGINT	987654
+	SMALLINT	100
+	TINYINT	25
+Decimal	DECIMAL(10,2)	25000.50
+	FLOAT	25.678
+String	CHAR(10)	'SQL'
+	VARCHAR(50)	'Navya'
+	NCHAR(10)	Unicode text
+	NVARCHAR(50)	'Navya'
+Date & Time	DATE	2026-12-11
+	TIME	10:30:00
+	DATETIME	Date + Time
+Boolean	BIT	0 or 1
+Binary	VARBINARY	Binary data
+
+2. Important Differences
+- CHAR → Fixed length.
+- VARCHAR → Variable length.
+- NCHAR / NVARCHAR → Unicode support.
+- INT → Whole numbers.
+- DECIMAL → Exact decimal values.
+- BIT → 0, 1 or NULL.
+3. Practical – DBeaver
+CREATE TABLE student (
+    id INT,
+    name VARCHAR(50),
+    age TINYINT,
+    mark DECIMAL(5,2),
+    dob DATE,
+    is_active BIT
+);
+
+SELECT * FROM student;
