@@ -1,0 +1,61 @@
+3. SQL Joins
+Definition: Joins are used to combine data from two or more tables based on a related column.
+
+Example tables:
+
+Students
+StudentID	Name	DeptID
+1	Navya	10
+2	Divya	20
+3	Nivya	30
+Departments
+DeptID	Department
+10	CSE
+20	AIDS
+40	ECE
+INNER JOIN
+Matching records only
+Both tables-la matching records mattum display aagum.
+SELECT Students.Name, Departments.Department
+FROM Students
+INNER JOIN Departments
+ON Students.DeptID = Departments.DeptID;
+
+
+Result: Navya – CSE, Divya – AIDS.
+LEFT JOIN (LEFT OUTER JOIN)
+All left table records
+Left table-la irukkura all records varum. Right table-la match illana NULL varum.
+SELECT Students.Name, Departments.Department
+FROM Students
+LEFT JOIN Departments
+ON Students.DeptID = Departments.DeptID;
+
+
+Result: Navya – CSE, Divya – AIDS, Nivya – NULL.
+RIGHT JOIN (RIGHT OUTER JOIN)
+All right table records
+Right table-la irukkura all records varum. Left table-la match illana NULL varum.
+SELECT Students.Name, Departments.Department
+FROM Students
+RIGHT JOIN Departments
+ON Students.DeptID = Departments.DeptID;
+
+
+Result: Navya – CSE, Divya – AIDS, NULL – ECE.
+FULL OUTER JOIN
+All records from both tables
+Rendu table-layum irukkura all records varum. Match illadha side-la NULL varum.
+SELECT Students.Name, Departments.Department
+FROM Students
+FULL OUTER JOIN Departments
+ON Students.DeptID = Departments.DeptID;
+
+
+Result: Navya – CSE, Divya – AIDS, Nivya – NULL, NULL – ECE.
+4. Join Comparison
+Join	Result
+INNER JOIN	Matching records only
+LEFT JOIN	All left + matching right
+RIGHT JOIN	All right + matching left
+FULL OUTER JOIN	All records from both tables
