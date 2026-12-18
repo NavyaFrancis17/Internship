@@ -1,0 +1,196 @@
+Full Stack Development
+
+## 1. Topics Learned
+- Introduction to Full Stack Development
+- Frontend, Backend and Database
+- Client-Server Architecture
+- Introduction to Java
+- Introduction to PostgreSQL
+- Development Environment Setup
+- Java JDK and JVM basics
+- Java Variables and Data Types
+- Basic Java Syntax
+
+## 2. Tools & Technologies
+- Java
+- PostgreSQL
+- Visual Studio Code
+- Windows PowerShell
+- Command Line Interface (CLI)
+
+## 3. Practical Exercises
+
+### Environment Setup
+- Checked Java installation using `java -version`.
+- Checked Java compiler using `javac -version`.
+- Checked PostgreSQL command-line tool using `psql --version`.
+- Learned about environment variables and PATH configuration.
+- Checked Maven installation using `mvn -version`.
+
+### Java Practice
+- Created a Java source file.
+- Practiced writing a basic Java program.
+- Used `class` and `main()` method.
+- Practiced variables and data types.
+- Used `Scanner` for user input.
+- Practiced arithmetic operations.
+- Used conditional statements (`if-else`).
+- Compiled Java programs using `javac`.
+- Executed Java programs using `java`.
+
+### Mini Task
+Created a Java console application that:
+1. Accepts product name from the user.
+2. Accepts product price.
+3. Checks whether the price is greater than ₹500.
+4. Applies a 10% discount when the condition is satisfied.
+5. Displays the final price.
+
+## 4. Key Concepts Understood
+- Difference between frontend and backend.
+- How frontend, backend and databases communicate.
+- Difference between JDK, JRE and JVM.
+- How Java source code is compiled and executed.
+- How user input is collected using Scanner.
+- How conditional statements control program execution.
+- How to run Java programs through PowerShell.
+
+##Practiced Codes
+-
+ public class Hello {
+     public static void main(String[] args) {
+         System.out.println("Hello World");
+         System.out.println("Welcome to Java");
+     }
+ }
+
+ public class Day_1 {
+     public static void main(String[] args) {
+
+         String name = "Navya";
+         int age = 22;
+         double salary = 25000.50;
+
+         System.out.println(name);
+         System.out.println(age);
+         System.out.println(salary);
+     }
+ }
+
+
+ int a = 10;
+ int b = 20;
+
+ System.out.println(a > b);   // false
+ System.out.println(a < b);   // true
+ System.out.println(a == b);  // false
+     }
+ }
+   int age = 22;
+
+// System.out.println(age >= 18 && age <= 60);
+//     }
+// }
+
+// public class Day_1 {
+//     public static void main(String[] args) {
+
+//         int age = 22;
+
+//         if (age >= 18) {
+//             System.out.println("Eligible to vote");
+//         } else {
+//             System.out.println("Not eligible to vote");
+//         }
+//     }
+// }
+
+// int stock = 5;
+
+// if (stock > 0) {
+//     System.out.println("Product Available");
+// } else {
+//     System.out.println("Out of Stock");
+// }
+//     }
+// }
+
+// for (int i = 1; i <= 5; i++) {
+//     System.out.println(i);
+// }
+//     }
+// }
+
+// int i = 1;
+
+// while (i <= 5) {
+//     System.out.println(i);
+//     i++;
+// }
+//     }
+// }
+
+// int i = 1;
+
+// do {
+//     System.out.println(i);
+//     i++;
+// } while (i <= 5);
+//     }
+// }
+// int[] prices = {100, 200, 300, 400, 500};
+
+// System.out.println(prices[0]);
+//     }
+// }
+
+public class Day_1 {
+
+    static void addNumbers() {
+        int a = 10;
+        int b = 20;
+
+        int sum = a + b;
+
+        System.out.println(sum);
+    }
+
+    public static void main(String[] args) {
+        addNumbers();
+    }
+}
+
+
+**TASK-1**
+import java.util.Scanner;
+public class Task_1 {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter product name: ");
+        String productName = sc.nextLine();
+
+        System.out.print("Enter product price: ");
+        double price = sc.nextDouble();
+
+        double discount = 0;
+
+        if (price > 500) {
+            discount = price * 0.10;
+        }
+
+        double finalPrice = price - discount;
+
+        System.out.println("\n--- Product Details ---");
+        System.out.println("Product Name: " + productName);
+        System.out.println("Original Price: Rs." + price);
+        System.out.println("Discount: Rs." + discount);
+        System.out.println("Final Price: Rs." + finalPrice);
+
+        sc.close();
+    }
+}
+
+## 5. Learning Outcome
+Gained an understanding of Full Stack Development fundamentals, development environment setup and basic Java programming. Practiced creating, compiling and executing a Java console application.
